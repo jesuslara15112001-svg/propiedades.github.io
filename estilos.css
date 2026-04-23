@@ -1,0 +1,64 @@
+/* Estilos Generales con ID */
+#cuerpo-informe {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #eef2f3;
+    color: #2c3e50;
+    margin: 0;
+    padding: 20px;
+}
+
+#contenedor-principal {
+    max-width: 850px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Estilos de encabezado con Clases */
+.titulo-principal {
+    text-align: center;
+    color: #1a5276;
+    border-bottom: 3px solid #1a5276;
+    padding-bottom: 15px;
+    margin-bottom: 5px;
+}
+
+.datos-grupo {
+    text-align: center;
+    font-size: 1.1em;
+    color: #7f8c8d;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+/* Estilos de las secciones con Clases */
+.seccion-propiedad {
+    border-bottom: 1px solid #eee;
+    padding: 20px 0;
+}
+
+.nombre-propiedad {
+    color: #d35400;
+    font-weight: bold;
+    font-size: 1.15em;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.descripcion-tecnica {
+    margin-bottom: 12px;
+    color: #34495e;
+}
+
+.codigo-ejemplo {
+    background-color: #f4f4f4;
+    color: #c0392b;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-family: 'Consolas', monospace;
+    display: inline-block;
+    border: 1px solid #ddd;
+}

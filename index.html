@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe Técnico de Propiedades CSS - Grupo 4</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="cuerpo-informe">
+
+    <div id="contenedor-principal">
+        <h1 class="titulo-principal">Investigación de Propiedades CSS</h1>
+        <div class="datos-grupo">  Estudiante: Jesús Lara</div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">1. height</span>
+            <p class="descripcion-tecnica">Determina la altura del área de contenido de un elemento. No incluye rellenos (padding), bordes o márgenes a menos que se use la propiedad <i>box-sizing</i>. Puede definirse en píxeles, porcentajes o unidades relativas al visor (vh).</p>
+            <code class="codigo-ejemplo">.header { height: 10vh; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">2. background-color</span>
+            <p class="descripcion-tecnica">Establece el color de fondo de un elemento. Se puede definir mediante nombres de colores, valores hexadecimales, RGB o HSL. Es fundamental para mejorar la legibilidad y el contraste visual.</p>
+            <code class="codigo-ejemplo">.card { background-color: #f0f0f0; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">3. letter-spacing</span>
+            <p class="descripcion-tecnica">Aumenta o disminuye el espacio entre los caracteres de un texto. Es una herramienta clave en tipografía para mejorar la estética de los títulos o la legibilidad en bloques de texto densos.</p>
+            <code class="codigo-ejemplo">.titulo-espaciado { letter-spacing: 0.2em; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">4. gap</span>
+            <p class="descripcion-tecnica">Es una propiedad abreviada que define el espacio (canaletas) entre filas y columnas en contenedores Grid, Flexbox y diseños de múltiples columnas. Evita tener que usar márgenes en los elementos hijos.</p>
+            <code class="codigo-ejemplo">.grid-container { gap: 15px 30px; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">5. transition-property</span>
+            <p class="descripcion-tecnica">Define qué propiedades CSS específicas deben tener un efecto de transición suave cuando cambian sus valores (por ejemplo, al pasar el ratón por encima). Se usa junto con <i>duration</i> y <i>timing-function</i>.</p>
+            <code class="codigo-ejemplo">.link { transition-property: color, transform; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">6. box-decoration-break</span>
+            <p class="descripcion-tecnica">Especifica cómo se renderizan el fondo, el borde y el relleno cuando un elemento (como un span de texto) se fragmenta en varias líneas o páginas. Puede mantener el estilo continuo o clonarlo en cada fragmento.</p>
+            <code class="codigo-ejemplo">.destacado { box-decoration-break: clone; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">7. table-layout</span>
+            <p class="descripcion-tecnica">Define el algoritmo que el navegador utiliza para distribuir el ancho de las columnas de una tabla. El valor <i>fixed</i> permite que la tabla cargue más rápido al basarse solo en el ancho de la primera fila.</p>
+            <code class="codigo-ejemplo">#tabla-datos { table-layout: fixed; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">8. align-items</span>
+            <p class="descripcion-tecnica">Alinea los elementos hijos (flex o grid items) a lo largo del eje secundario del contenedor. Es esencial para centrar contenido verticalmente dentro de una fila.</p>
+            <code class="codigo-ejemplo">.navbar { align-items: center; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">9. white-space</span>
+            <p class="descripcion-tecnica">Controla cómo se procesan los espacios en blanco dentro de un elemento. Puede forzar que el texto no salte de línea (nowrap) o que respete los saltos de línea escritos en el código HTML (pre).</p>
+            <code class="codigo-ejemplo">.codigo-texto { white-space: pre; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">10. float</span>
+            <p class="descripcion-tecnica">Ubica un elemento a la izquierda o a la derecha de su contenedor, permitiendo que el contenido de texto fluya a su alrededor. Aunque fue muy usado para maquetar, hoy se usa principalmente para imágenes dentro de artículos.</p>
+            <code class="codigo-ejemplo">.foto-perfil { float: right; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">11. animation-fill-mode</span>
+            <p class="descripcion-tecnica">Determina cómo se aplican los estilos de una animación antes de que empiece (delay) y después de que termine. El valor <i>forwards</i> mantiene el estado final de la animación de forma permanente.</p>
+            <code class="codigo-ejemplo">.entrada { animation-fill-mode: both; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">12. grid-column</span>
+            <p class="descripcion-tecnica">Propiedad abreviada que especifica el tamaño y la ubicación de un elemento dentro de las columnas de un Grid Layout, definiendo dónde empieza y dónde termina la celda.</p>
+            <code class="codigo-ejemplo">.sidebar { grid-column: 1 / 4; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">13. border-radius</span>
+            <p class="descripcion-tecnica">Define el radio de las esquinas de un elemento, permitiendo crear bordes redondeados, elipses o círculos perfectos. Acepta valores en píxeles o porcentajes.</p>
+            <code class="codigo-ejemplo">.avatar { border-radius: 50%; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">14. pointer-events</span>
+            <p class="descripcion-tecnica">Establece bajo qué circunstancias un elemento gráfico puede convertirse en el objetivo de eventos de puntero (clic, hover). Se usa para hacer que un elemento sea "invisible" a los clics.</p>
+            <code class="codigo-ejemplo">.overlay-decorativo { pointer-events: none; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">15. bottom</span>
+            <p class="descripcion-tecnica">Define la distancia entre el borde inferior de un elemento posicionado y el borde inferior de su contenedor de referencia. Solo funciona si la propiedad <i>position</i> es distinta a <i>static</i>.</p>
+            <code class="codigo-ejemplo">#boton-flotante { bottom: 20px; position: fixed; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">16. text-transform</span>
+            <p class="descripcion-tecnica">Controla la capitalización del texto de un elemento. Puede convertir todo a mayúsculas, minúsculas o poner en mayúscula la primera letra de cada palabra sin cambiar el HTML original.</p>
+            <code class="codigo-ejemplo">.btn-submit { text-transform: uppercase; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">17. list-style-type</span>
+            <p class="descripcion-tecnica">Establece el diseño del marcador del ítem de una lista (como círculos, cuadrados, números romanos o letras). Se aplica directamente a los elementos de lista o a su contenedor padre.</p>
+            <code class="codigo-ejemplo">.lista-ordenada { list-style-type: lower-roman; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">18. grid-row-gap</span>
+            <p class="descripcion-tecnica">Define específicamente el tamaño del espacio entre las filas de un diseño Grid. En las versiones más modernas de CSS, esta propiedad ha sido renombrada simplemente a <i>row-gap</i>.</p>
+            <code class="codigo-ejemplo">.main-grid { grid-row-gap: 2rem; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">19. display</span>
+            <p class="descripcion-tecnica">Es la propiedad más importante para controlar el diseño de una página. Determina cómo se comporta un elemento como caja (bloque, línea, flexible, grid) y si afecta al flujo de los demás elementos.</p>
+            <code class="codigo-ejemplo">.oculto { display: none; }</code>
+        </div>
+
+        <div class="seccion-propiedad">
+            <span class="nombre-propiedad">20. overflow-wrap</span>
+            <p class="descripcion-tecnica">Anteriormente conocida como <i>word-wrap</i>, permite al navegador romper líneas de texto dentro de una palabra para evitar que una cadena de caracteres muy larga desborde el contenedor.</p>
+            <code class="codigo-ejemplo">.url-larga { overflow-wrap: break-word; }</code>
+        </div>
+
+    </div>
+</body>
+</html>
